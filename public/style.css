@@ -1,0 +1,624 @@
+/* General Header Styling */
+header {
+  padding: 10px 30px;
+  background: #f5f5f5;
+}
+
+/* Top row: logo + company info */
+.top-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+}
+
+.company-info {
+  display: flex;
+  flex-direction: column; /* stack name + tagline */
+}
+
+.company-name {
+  font-size: 38px;
+  font-weight: bold;
+  color: #b30000;
+}
+
+.tagline {
+  font-size: 26px;
+  font-weight: 500;
+  color: #444;
+  margin-top: 4px;
+}
+
+/* Navigation bar */
+nav {
+  background: #b30000;
+  margin-top: 60px;        /* ~1 inch below logo row */
+  padding: 10px 30px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 90px;               /* ~1 inch spacing between items */
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+nav ul li a:hover {
+  opacity: 0.7;
+}
+
+/* Page Content */
+.content {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.content h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #b30000;
+}
+
+.content h2 {
+  font-size: 22px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #b30000;
+}
+
+.why-choose ul {
+  list-style: disc;
+  margin-left: 25px;
+}
+
+/* Contact Info Section */
+.contact-info {
+  margin-bottom: 30px;
+}
+
+/* Contact Form */
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form label {
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.contact-form button {
+  background: #b30000;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact-form button:hover {
+  opacity: 0.8;
+}
+
+/* Highlight active nav menu */
+nav ul li a.active {
+  text-decoration: underline;
+}
+
+/* Inquiry Form (same style as contact form) */
+.inquiry-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.inquiry-form button {
+  background: #b30000;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.inquiry-form label {
+  font-weight: bold;
+}
+
+/* Footer Section */
+footer {
+  background: #b30000;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 50px;
+}
+
+footer h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+footer p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #fff;
+  color: #b30000;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-btn:hover {
+  background: #f2f2f2;
+}
+
+/* Product Section */
+.product {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.product img {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h2 {
+  color: #b30000;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+/* Interested Button */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #b30000;
+  color: #fff;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #8a0000;
+}
+
+
+/* ========================================
+   SERVICES SECTION STYLES
+   Theme Color: #b30000 (Deep Red)
+   ======================================== */
+
+/* Services Section Container */
+.services {
+    padding: 100px 40px;
+    background: #f8f9fa;
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 {
+    font-size: 2.8em;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.section-title p {
+    font-size: 1.2em;
+    color: #7f8c8d;
+    font-weight: 400;
+}
+
+/* Services Grid Layout */
+.services-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+/* Individual Service Card */
+.service-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    text-align: center;
+    cursor: pointer;
+    border-top: 4px solid transparent;
+}
+
+/* Service Card Hover Effect */
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(179, 0, 0, 0.2);
+    border-top-color: #b30000;
+}
+
+/* Service Icon */
+.service-icon {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    color: #b30000;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1);
+}
+
+/* Service Card Title */
+.service-card h3 {
+    font-size: 1.6em;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.service-card:hover h3 {
+    color: #b30000;
+}
+
+/* Service Card Description */
+.service-card p {
+    color: #7f8c8d;
+    line-height: 1.8;
+    font-size: 1em;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .services {
+        padding: 60px 20px;
+    }
+
+    .section-title h2 {
+        font-size: 2em;
+    }
+
+    .section-title p {
+        font-size: 1em;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .service-card {
+        padding: 30px;
+    }
+
+    .service-icon {
+        font-size: 2.8em;
+    }
+
+    .service-card h3 {
+        font-size: 1.4em;
+    }
+}
+
+@media (max-width: 480px) {
+    .services {
+        padding: 40px 15px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+}
+
+/* ========================================
+   STATS SECTION STYLES
+   Theme Color: #b30000 (Deep Red)
+   ======================================== */
+
+/* Stats Section Container */
+.stats {
+    padding: 80px 40px;
+    background: #2c3e50;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Optional: Add subtle background pattern */
+.stats::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        linear-gradient(30deg, rgba(179,0,0,0.05) 12%, transparent 12.5%, transparent 87%, rgba(179,0,0,0.05) 87.5%, rgba(179,0,0,0.05)),
+        linear-gradient(150deg, rgba(179,0,0,0.05) 12%, transparent 12.5%, transparent 87%, rgba(179,0,0,0.05) 87.5%, rgba(179,0,0,0.05));
+    background-size: 80px 140px;
+    pointer-events: none;
+    opacity: 0.3;
+}
+
+/* Stats Grid Layout */
+.stats-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Individual Stat Box */
+.stat-box {
+    padding: 30px 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    border: 2px solid rgba(179,0,0,0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Stat Box Hover Effect */
+.stat-box:hover {
+    background: rgba(179,0,0,0.1);
+    border-color: #b30000;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(179,0,0,0.4);
+}
+
+/* Stat Number */
+.stat-box h3 {
+    font-size: 3.5em;
+    color: #b30000;
+    margin-bottom: 10px;
+    font-weight: bold;
+    line-height: 1;
+    transition: all 0.3s ease;
+    text-shadow: 0 2px 10px rgba(179,0,0,0.3);
+}
+
+.stat-box:hover h3 {
+    transform: scale(1.1);
+    color: #dc143c;
+    text-shadow: 0 4px 20px rgba(179,0,0,0.5);
+}
+
+/* Stat Label */
+.stat-box p {
+    font-size: 1.2em;
+    color: #ecf0f1;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Counter Animation (Optional - requires JavaScript) */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-box.animated h3 {
+    animation: countUp 0.8s ease-out;
+}
+
+/* Alternative Layouts */
+
+/* Compact Layout */
+.stats-grid.compact {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+}
+
+.stats-grid.compact .stat-box h3 {
+    font-size: 2.8em;
+}
+
+.stats-grid.compact .stat-box p {
+    font-size: 1em;
+}
+
+/* Large Layout */
+.stats-grid.large {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 50px;
+}
+
+.stats-grid.large .stat-box {
+    padding: 50px 30px;
+}
+
+.stats-grid.large .stat-box h3 {
+    font-size: 4.5em;
+}
+
+.stats-grid.large .stat-box p {
+    font-size: 1.4em;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .stats {
+        padding: 60px 20px;
+    }
+
+    .stats-grid {
+        gap: 25px;
+    }
+
+    .stat-box {
+        padding: 25px 15px;
+    }
+
+    .stat-box h3 {
+        font-size: 2.8em;
+    }
+
+    .stat-box p {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 500px) {
+    .stats {
+        padding: 40px 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .stat-box h3 {
+        font-size: 2.5em;
+    }
+}
+
+/* Alternative Color Schemes (Optional) */
+
+/* Light Theme with Red Accents */
+.stats.light-theme {
+    background: #ecf0f1;
+    color: #2c3e50;
+}
+
+.stats.light-theme .stat-box {
+    background: white;
+    border-color: rgba(179,0,0,0.2);
+}
+
+.stats.light-theme .stat-box:hover {
+    box-shadow: 0 10px 30px rgba(179,0,0,0.2);
+    border-color: #b30000;
+}
+
+.stats.light-theme .stat-box p {
+    color: #7f8c8d;
+}
+
+.stats.light-theme .stat-box h3 {
+    color: #b30000;
+}
+
+/* Dark Red Background */
+.stats.red-theme {
+    background: linear-gradient(135deg, #b30000, #8b0000);
+}
+
+.stats.red-theme .stat-box {
+    border-color: rgba(255,255,255,0.3);
+}
+
+.stats.red-theme .stat-box h3 {
+    color: #ffffff;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.stats.red-theme .stat-box:hover {
+    background: rgba(255,255,255,0.15);
+    border-color: rgba(255,255,255,0.6);
+}
+
+/* Icons with Stats (Optional Enhancement) */
+.stat-box .stat-icon {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    color: #b30000;
+    opacity: 0.8;
+}
+
+.stat-box:hover .stat-icon {
+    opacity: 1;
+    transform: scale(1.1);
+}
+

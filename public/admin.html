@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raj Enterprise</title>
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <main class="container admin">
+    <h2>Admin — Messages</h2>
+    <div>
+      <label>Status:
+        <select id="statusFilter">
+          <option value="">All</option>
+          <option value="pending">Pending</option>
+          <option value="approved">Approved</option>
+          <option value="rejected">Rejected</option>
+        </select>
+      </label>
+      <button id="load">Load</button>
+    </div>
+
+    <div id="messages"></div>
+  </main>
+
+  <script>
+    async function loadMessages() {
+      const status = document.getElementById('statusFilter').value;
+      const qs = status ? '?status=' + status : '';
+      const res = await fetch('/admin/messages' + qs, { credentials: 'include' });
+      if (!res.ok) {
+        document.getElementById('messages').innerText = 'Error: ' + res.status;
+        return;
+      }
+      const data = await res.json();
+      const container = document.getElementById('messages');
+      container.innerHTML = '';
+      if (!data.data || data.data.length === 0) return container.innerText = 'No messages';
+      data.data.forEach(m => {
+        const el = document.createElement('div');
+        el.className = 'msg';
+        el.innerHTML = `<h4>${m.name} — ${m.email} — ${m.status}</h4>
+          <p>${m.message || ''}</p>
+          <small>${new Date(m.createdAt).toLocaleString()}</small>
+          <div>
+            <button onclick="action('${m._id}','approve')">Approve</button>
+            <button onclick="action('${m._id}','reject')">Reject</button>
+          </div>`;
+        container.appendChild(el);
+      });
+    }
+    async function action(id, act) {
+      const res = await fetch('/admin/messages/' + id + '/' + act, { method: 'POST' });
+      if (res.ok) loadMessages(); else alert('Error');
+    }
+    document.getElementById('load').addEventListener('click', loadMessages);
+    // initial load (may prompt for basic auth)
+    // loadMessages();
+  </script>
+</body>
+</html>

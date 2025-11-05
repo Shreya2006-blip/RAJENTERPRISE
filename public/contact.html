@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Raj Enterprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="top-row">
+      <img src="C:\RajEnterprise\public\images\Logo.png" alt="Raj Enterprise Logo" class="logo">
+      <div class="company-info">
+        <span class="company-name">Raj Enterprise</span>
+        <span class="tagline">Manufacturer & Supplier</span>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="inquiry.html">Inquiry</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1>Contact Us</h1>
+    <p>
+      We’d love to hear from you. Whether you have inquiries about our products, 
+      need technical support, or want to place an order — feel free to get in touch.
+    </p>
+
+    <!-- Contact Page Content -->
+    <section class="contact-info">
+      <h2>Our Office</h2>
+      <p><strong>Raj Enterprise</strong></p>
+      <p>Address: Shivaji Nagar CHS, Tagore Nagar 5A, Vikhroli East, Mumbai-400083</p>
+      <p>Email: rajbenterprise@gmail.com</p>
+      <p>Phone: +91 9594546471</p>
+    </section>
+
+    <!-- Contact Form -->
+    <form action="/send-message" method="POST">
+      <label for="name">Your Name</label>
+      <input type="text" name="name" id="name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" name="email" id="email" required>
+
+      <label for="phone">Phone</label>
+      <input type="text" name="phone" id="phone">
+
+      <label for="message">Message</label>
+      <textarea name="message" id="message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <script src="js/main.js"></script>
+  <footer>
+    <p>© Raj Enterprise. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
